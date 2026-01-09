@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彩票號碼產生器 | Lottery Number Generator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeInDown 0.8s ease;
+        }
+
+        .header h1 {
+            color: white;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.2em;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .tool-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .tool-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .tool-title {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .tool-subtitle {
+            font-size: 1em;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .tool-description {
+            font-size: 0.9em;
+            color: #888;
+            line-height: 1.6;
+        }
+
+        .hk-card {
+            animation-delay: 0.1s;
+        }
+
+        .uk-card {
+            animation-delay: 0.2s;
+        }
+
+        .footer {
+            text-align: center;
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9em;
+            animation: fadeIn 1s ease 0.5s both;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎲 彩票工具箱</h1>
+            <p>Lottery Tools Collection</p>
+        </div>
+
+        <div class="tools-grid">
+            <a href="hk-lottery.html" class="tool-card hk-card">
+                <span class="tool-icon">🇭🇰</span>
+                <div class="tool-title">香港六合彩</div>
+                <div class="tool-subtitle">Hong Kong Mark Six</div>
+                <div class="tool-description">
+                    隨機產生六合彩號碼<br>
+                    6個號碼 (1-49) + 1個特別號
+                </div>
+            </a>
+
+            <a href="uk-lottery.html" class="tool-card uk-card">
+                <span class="tool-icon">🇬🇧</span>
+                <div class="tool-title">英國國家彩票</div>
+                <div class="tool-subtitle">UK National Lottery</div>
+                <div class="tool-description">
+                    隨機產生英國彩票號碼<br>
+                    6個號碼 (1-59)
+                </div>
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>💡 提示：點擊卡片進入對應的號碼產生器</p>
+            <p style="margin-top: 10px; font-size: 0.8em;">© 2025 Billion KM Studio</p>
+        </div>
+    </div>
+</body>
+</html>
